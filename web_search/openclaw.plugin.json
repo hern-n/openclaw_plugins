@@ -1,0 +1,13 @@
+{
+  "id": "web-search",
+  "name": "Web Search",
+  "version": "1.0.0",
+  "skills": ["./skills"],
+  "configSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "uiHints": {
+    "categories": ["tools"]
+  }
+}
