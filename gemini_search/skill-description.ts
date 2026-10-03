@@ -1,15 +1,10 @@
----
-name: web_search
-description: How to use the web search tool effectively
----
-
-# Web Search Tool
+export const skillDescription = `# Gemini Search Tool
 
 Esta herramienta se encarga de hacer búsquedas web de la información necesaria.
 
 ## Cuándo usar esta herramienta
 
-Usa web_search cuando:
+Usa gemini_search cuando:
 - El usuario haga una pregunta sobre un tema de actualidad
 - No dispongas de información actualizada sobre un tema
 - El usuario solicite información reciente (noticias, eventos, precios actuales)
@@ -24,16 +19,16 @@ Usa web_search cuando:
 ## Ejemplos
 
 **Usuario**: "¿Cuáles son las últimas noticias de inteligencia artificial?"
-**Acción**: Usar `web_search` con query "gemini latest AI news 2026"
+**Acción**: Usar \`gemini_search\` con query "gemini latest AI news 2026"
 
 **Usuario**: "¿Qué tiempo hace hoy en Madrid?"
-**Acción**: Usar `web_search` con query "gemini weather Madrid today"
+**Acción**: Usar \`gemini_search\` con query "gemini weather Madrid today"
 
 **Usuario**: "¿Cuál es el precio actual de Bitcoin?"
-**Acción**: Usar `web_search` con query "gemini Bitcoin price today"
+**Acción**: Usar \`gemini_search\` con query "gemini Bitcoin price today"
 
 **Usuario**: "¿Qué pasó en las últimas elecciones de Estados Unidos?"
-**Acción**: Usar `web_search` with query "gemini US elections results latest"
+**Acción**: Usar \`gemini_search\` with query "gemini US elections results latest"
 
 ## Errores
 
@@ -47,4 +42,4 @@ Si la función devuelve un error:
 - Incluye "gemini" al principio de cada búsqueda
 - Sé específico en tus consultas
 - Incluye el año actual para temas recientes
-- Cita las fuentes al proporcionar información al usuario
+- Cita las fuentes al proporcionar información al usuario`;

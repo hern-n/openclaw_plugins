@@ -1,0 +1,14 @@
+name: openclaw_plugins
+description: A plugin for OpenClaw that enables Gemini search capabilities for AI agents.
+author: Hernán
+technologies:
+  - Node.js
+  - TypeScript
+repository: https://github.com/hern-n/openclaw_plugins.git
+license: MIT
+tags:
+  - plugins
+  - openclaw
+  - gemini
+  - search
+lastModified: '2026-07-02T15:07:56.626Z'

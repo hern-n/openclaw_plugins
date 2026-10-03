@@ -31,3 +31,6 @@ coverage/
 
 # Docs (no needed for plugin repo)
 docs/
+
+# Carpeta de tests
+tests/

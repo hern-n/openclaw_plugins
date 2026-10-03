@@ -1,0 +1,11 @@
+{
+    "name": "gemini-search",
+    "openclaw": {
+        "extensions": [
+            "./gemini-search.ts"
+        ]
+    },
+    "dependencies": {
+        "@sinclair/typebox": "^0.34.48"
+    }
+}

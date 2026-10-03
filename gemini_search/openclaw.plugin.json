@@ -1,6 +1,6 @@
 {
-  "id": "web-search",
-  "name": "Web Search",
+  "id": "gemini-search",
+  "name": "Gemini Search",
   "version": "1.0.0",
   "skills": ["./skills"],
   "configSchema": {

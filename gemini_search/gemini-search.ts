@@ -1,5 +1,6 @@
 import { Type } from "@sinclair/typebox";
 import type { PluginAPI } from "openclaw";
+import { skillDescription } from "./skill-description";
 
 const GOOGLE_SEARCH_URL = "https://www.google.com/search?q=";
 
@@ -12,23 +13,23 @@ function extractDivContent(html: string, divClass: string): string | null {
   }
 
   let content = match[1];
-  content = content.replace(/<script[^>]*>[\\s\\S]*?<\\/script>/gi, "");
-  content = content.replace(/<style[^>]*>[\\s\\S]*?<\\/style>/gi, "");
+  content = content.replace(/<script[^>]*>[\s\S]*?<\/script>/gi, "");
+  content = content.replace(/<style[^>]*>[\s\S]*?<\/style>/gi, "");
   content = content.replace(/<[^>]+>/g, "");
   content = content.replace(/&nbsp;/g, " ");
   content = content.replace(/&amp;/g, "&");
   content = content.replace(/&lt;/g, "<");
   content = content.replace(/&gt;/g, ">");
   content = content.replace(/&quot;/g, '"');
-  content = content.replace(/\\s+/g, " ").trim();
+  content = content.replace(/\s+/g, " ").trim();
 
   return content;
 }
 
 export default function (api: PluginAPI) {
   api.registerTool({
-    name: "web_search",
-    description: "Search Google for information. Adds 'gemini' to query to get AI results. Returns scraped content from Google results.",
+    name: "gemini_search",
+    description: skillDescription,
     parameters: Type.Object({
       query: Type.String({ description: "Search query (without 'gemini' prefix - it's added automatically)" }),
     }),

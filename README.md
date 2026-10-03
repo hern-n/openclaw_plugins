@@ -1,10 +1,10 @@
-# OpenClaw Web Search Plugin
+# OpenClaw Gemini Search Plugin
 
-A plugin for [OpenClaw](https://github.com/openclaw) that enables web search capabilities for AI agents.
+A plugin for [OpenClaw](https://github.com/openclaw) that enables Gemini search capabilities for AI agents.
 
 ## What it does
 
-This plugin adds a `web_search` tool that allows the AI agent to search the web for current information. When the agent needs up-to-date data, news, or facts beyond its training data, it can use this tool to find the information on Google.
+This plugin adds a `gemini_search` tool that allows the AI agent to search the web for current information. When the agent needs up-to-date data, news, or facts beyond its training data, it can use this tool to find the information on Google.
 
 ## Features
 
@@ -15,9 +15,9 @@ This plugin adds a `web_search` tool that allows the AI agent to search the web 
 
 ## Installation
 
-1. Copy the `web_search` folder to your OpenClaw plugins directory
+1. Copy the `gemini_search` folder to your OpenClaw plugins directory
 2. Restart OpenClaw
-3. Add `web_search` to your agent's tools allowlist
+3. Add `gemini_search` to your agent's tools allowlist
 
 ## Configuration
 
@@ -34,7 +34,7 @@ The agent automatically uses this tool when:
 
 ```json
 {
-  "name": "web_search",
+  "name": "gemini_search",
   "description": "Search Google for information. Adds 'gemini' to query to get AI results.",
   "parameters": {
     "type": "object",
@@ -52,11 +52,11 @@ The agent automatically uses this tool when:
 ## Files
 
 ```
-web_search/
+gemini_search/
 ├── openclaw.plugin.json    # Plugin manifest
-├── web-search.ts          # Tool implementation
+├── gemini-search.ts          # Tool implementation
 └── skills/
-    └── web-search.md      # Agent instructions
+    └── gemini-search.md      # Agent instructions
 ```
 
 ## Requirements
