@@ -19,7 +19,7 @@ Usa gemini_search cuando:
 ## Ejemplos
 
 **Usuario**: "¿Cuáles son las últimas noticias de inteligencia artificial?"
-**Acción**: Usar \`gemini_search\` con query "gemini latest AI news 2026"
+**Acción**: Usar \`gemini_search\` con query "gemini latest AI news ${new Date().getFullYear()}"
 
 **Usuario**: "¿Qué tiempo hace hoy en Madrid?"
 **Acción**: Usar \`gemini_search\` con query "gemini weather Madrid today"
